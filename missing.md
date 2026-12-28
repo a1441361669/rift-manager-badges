@@ -1,0 +1,33 @@
+# 缺少当年可核实官方图标的队伍
+以下仅显示文字。日期以卡内开局赛季为准。
+- 2014 LPL　LGD、WE、IG、WEA、YG
+- 2014 LCK　MKZ
+- 2015 LPL　QG、VG、OMG、Snake、M3、RNG、WE、UP、King
+- 2015 LEC　Copenhagen Wolves
+- 2015 LCS　Team 8
+- 2016 LCS　Team EnVyUs
+- 2017 LCS　Team EnVyUs
+- 2017 LEC　Ninjas in Pyjamas
+- 2018 LEC　FC Schalke 04 Esports
+- 2019 LEC　FC Schalke 04 Esports
+- 2020 LPL　V5、IG、WE、FPX、RNG、EDG、VG、BLG、OMG、ES、LNG、RW、DMO
+- 2020 LCK　SB、DYN、HLE、SP
+- 2020 LEC　FC Schalke 04 Esports、SK Gaming、Excel Esports、Misfits Gaming、Team Vitality、Origen
+- 2020 LCS　Cloud9、Golden Guardians、Evil Geniuses.NA、100 Thieves、Dignitas、Counter Logic Gaming、Immortals
+- 2021 LPL　WE、RA、SN、BLG、TES、OMG、JDG、LGD、IG、RW、UP、TT、V5
+- 2021 LCK　NS、AF、LSB、KT、BRO、DRX
+- 2021 LEC　G2 Esports、Misfits Gaming、Team Vitality、Astralis、Excel Esports、SK Gaming、FC Schalke 04 Esports
+- 2021 LCS　TSM、Evil Geniuses.NA、Immortals、Dignitas、Golden Guardians、FlyQuest、Counter Logic Gaming
+- 2022 LPL　LNG、V5、WBG、FPX、OMG、BLG、IG、TT、AL、LGD、RA、UP、WE
+- 2022 LCK　LSB、KT、NS、KDF、HLE、BRO
+- 2022 LEC　Misfits Gaming、Excel Esports、Team Vitality、Astralis、SK Gaming、Team BDS
+- 2022 LCS　Team Liquid、Counter Logic Gaming、FlyQuest、TSM、Golden Guardians、Immortals、Dignitas
+- 2023 LPL　TES、EDG、OMG、RNG、NIP、WE、TT、FPX、IG、AL、UP、RA、LGD
+- 2023 LCK　HLE、DRX、BRO、NS、LSB、KDF
+- 2023 LEC　Excel Esports、Team Heretics、SK Gaming、KOI、Astralis、Team Vitality
+- 2023 LCS　Team Liquid、Evil Geniuses.NA、TSM、Dignitas、100 Thieves、FlyQuest、Immortals
+- 2024 LPL　BLG、WBG、TES、LNG、AL、NIP、JDG、TT、FPX、IG、LGD、RA、OMG、UP、EDG、WE、RNG
+- 2024 LCK　HLE、GEN、DK、KT、KDF、BFX、NS、DRX、BRO
+- 2024 LEC　G2 Esports、Fnatic、Team BDS、Karmine Corp、SK Gaming、GIANTX、MAD Lions KOI、Team Heretics、Rogue、Team Vitality
+- 2024 LCS　FlyQuest、Team Liquid、100 Thieves、Cloud9、Dignitas、NRG、Shopify Rebellion、Immortals
+- 2026 LCS　Team Liquid
